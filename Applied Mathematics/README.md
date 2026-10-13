@@ -1,1 +1,23 @@
-#Applied Mathematics
+## A repository containing projects that I have completed during my graduate studies.
+## Semester 1:
+* ### Economathematics
+* ### Partial Differential Equations with Applications in Physics and Industry
+* ### Life Insurance Models
+* ### Data Mining
+* ### Introduction Into Big Data Analytics
+* ### Principles of Economics
+* ### English C1+
+
+## Semester 2:
+* ### Optimization Theory
+* ### Agent-based Modelling of Complex Systems
+* ### Analysis of Unstructured Data
+* ### Machine Learning
+* ### Mathematical Image Processing
+* ### Ethics of New Technologies
+* ### German A1
+
+## Semester 7:
+* ### Perturbation Methods
+* ### Diploma Seminar
+* ### Dipoloma Thesis
