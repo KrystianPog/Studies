@@ -1,1 +1,52 @@
-# Matematyka Stosowana
+## A repository containing projects that I have completed during my engineering studies.
+## Semester 1:
+* ### Mathematical Analysis I
+* ### Elements of Logic and Set Theory
+* ### Linear Algebra and Analytic Geometry
+* ### The Review of Selected Technical Achievments
+* ### Introduction to Computer Science and Programming
+* ### Sociology
+
+## Semester 2:
+* ### Algebra
+* ### Mathematical Analysis II
+* ### Mathematical Packages
+* ### Programming
+* ### Information Technologies
+
+## Semester 3:
+* ### Probability Theory
+* ### Physics of Simple Systems
+* ### Differential Equations in Technology
+* ### Methods of Real and Complex Analysis
+* ### Algorithms and Data Structures
+* ### English B2
+
+## Semester 4:
+* ### Applied Statistics
+* ### Stochastic Modelling
+* ### Physics of Complex Systems
+* ### Signal Analysis
+* ### Computer Simulation
+* ### Basics of Negotiation
+* ### English C1
+
+## Semester 5:
+* ### Computer Analysis of Time Series
+* ### Numerical Methods
+* ### Stochastic Processes and Their Applications
+* ### Modelling of Financial Markets
+* ### Applied Partial Differential Equations
+* ### Fundamentals of Management
+
+## Semester 6:
+* ### Enterprise Risk Management
+* ### Databases
+* ### Mathematics for Inudustry
+* ### Operational Reserach
+
+## Semester 7:
+* ### Mathematics of Life Insurance
+* ### Data Formatting Languages
+* ### Diploma Seminar
+* ### Dipoloma Thesis
