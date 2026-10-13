@@ -4,7 +4,8 @@
 * ### Elements of Logic and Set Theory
 * ### Linear Algebra and Analytic Geometry
 * ### The Review of Selected Technical Achievments
-* ### Introduction to Computer Science and Programming
+* ### Introduction to Computer Science and Programming:
+    * https://github.com/KrystianPog/Introduction-to-Computer-Science-and-Programming
 * ### Sociology
 
 ## Semester 2:
