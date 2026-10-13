@@ -1,1 +1,1 @@
-# Studies
+## This is a repository containing projects that I have completed during my engineering and graduate studies.
