@@ -11,7 +11,8 @@
 ## Semester 2:
 * ### Algebra
 * ### Mathematical Analysis II
-* ### Mathematical Packages
+* ### Mathematical Packages:
+    * https://github.com/KrystianPog/Mathematical-Packages
 * ### Programming
 * ### Information Technologies
 
