@@ -14,6 +14,7 @@
 * ### Mathematical Packages:
     * https://github.com/KrystianPog/Mathematical-Packages
 * ### Programming
+    * https://github.com/KrystianPog/Programming
 * ### Information Technologies
 
 ## Semester 3:
