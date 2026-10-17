@@ -25,6 +25,7 @@
     * https://github.com/KrystianPog/Differential-Equations-in-Technology
 * ### Methods of Real and Complex Analysis
 * ### Algorithms and Data Structures
+    * https://github.com/KrystianPog/Algorithms-and-Data-Structures
 * ### English B2
 
 ## Semester 4:
