@@ -16,6 +16,7 @@
 * ### Programming
     * https://github.com/KrystianPog/Programming
 * ### Information Technologies
+    * https://github.com/KrystianPog/Information-Technologies
 
 ## Semester 3:
 * ### Probability Theory
