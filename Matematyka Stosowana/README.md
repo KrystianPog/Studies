@@ -33,6 +33,7 @@
     * https://github.com/KrystianPog/Applied-Statistics
 * ### Stochastic Modelling
 * ### Physics of Complex Systems
+    * https://github.com/KrystianPog/Physics-of-Complex-Systems
 * ### Signal Analysis
 * ### Computer Simulation
 * ### Basics of Negotiation
