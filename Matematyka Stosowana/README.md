@@ -30,6 +30,7 @@
 
 ## Semester 4:
 * ### Applied Statistics
+    * https://github.com/KrystianPog/Applied-Statistics
 * ### Stochastic Modelling
 * ### Physics of Complex Systems
 * ### Signal Analysis
