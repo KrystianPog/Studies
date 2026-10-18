@@ -36,6 +36,7 @@
     * https://github.com/KrystianPog/Physics-of-Complex-Systems
 * ### Signal Analysis
 * ### Computer Simulation
+    * https://github.com/KrystianPog/Computer-Simulation
 * ### Basics of Negotiation
 * ### English C1
 
