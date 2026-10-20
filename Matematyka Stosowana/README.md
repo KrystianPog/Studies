@@ -42,6 +42,7 @@
 
 ## Semester 5:
 * ### Computer Analysis of Time Series
+    * https://github.com/KrystianPog/Computer-Analysis-of-Time-Series
 * ### Numerical Methods
 * ### Stochastic Processes and Their Applications
 * ### Modelling of Financial Markets
