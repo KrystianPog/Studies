@@ -47,6 +47,7 @@
 * ### Stochastic Processes and Their Applications
 * ### Modelling of Financial Markets
 * ### Applied Partial Differential Equations
+    * https://github.com/KrystianPog/Applied-Partial-Differential-Equations
 * ### Fundamentals of Management
 
 ## Semester 6:
