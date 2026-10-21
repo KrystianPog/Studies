@@ -44,6 +44,7 @@
 * ### Computer Analysis of Time Series
     * https://github.com/KrystianPog/Computer-Analysis-of-Time-Series
 * ### Numerical Methods
+    * https://github.com/KrystianPog/Numerical-Methods
 * ### Stochastic Processes and Their Applications
 * ### Modelling of Financial Markets
 * ### Applied Partial Differential Equations
