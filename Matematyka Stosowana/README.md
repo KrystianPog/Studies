@@ -54,6 +54,7 @@
 ## Semester 6:
 * ### Enterprise Risk Management
 * ### Databases
+    * https://github.com/KrystianPog/Databases
 * ### Mathematics for Inudustry
 * ### Operational Reserach
 
