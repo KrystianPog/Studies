@@ -62,5 +62,6 @@
 ## Semester 7:
 * ### Mathematics of Life Insurance
 * ### Data Formatting Languages
+    * https://github.com/KrystianPog/Data-Formatting-Languages
 * ### Diploma Seminar
 * ### Dipoloma Thesis
