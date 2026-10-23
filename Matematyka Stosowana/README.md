@@ -65,3 +65,4 @@
     * https://github.com/KrystianPog/Data-Formatting-Languages
 * ### Diploma Seminar
 * ### Dipoloma Thesis
+    * https://github.com/KrystianPog/Engineering-Thesis
