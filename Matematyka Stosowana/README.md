@@ -56,6 +56,7 @@
 * ### Databases
     * https://github.com/KrystianPog/Databases
 * ### Mathematics for Inudustry
+    * https://github.com/KrystianPog/Mathematics-for-Inudustry
 * ### Operational Reserach
 
 ## Semester 7:
