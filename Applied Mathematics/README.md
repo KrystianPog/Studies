@@ -15,6 +15,7 @@
 * ### Agent-based Modelling of Complex Systems
     * https://github.com/KrystianPog/Agent-based-Modelling-of-Complex-Systems
 * ### Analysis of Unstructured Data
+    * https://github.com/KrystianPog/Analysis-of-Unstructured-Data
 * ### Machine Learning
 * ### Mathematical Image Processing
 * ### Ethics of New Technologies
