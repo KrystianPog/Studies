@@ -6,6 +6,7 @@
 * ### Data Mining
     * https://github.com/KrystianPog/Data-Mining
 * ### Introduction Into Big Data Analytics
+    * https://github.com/KrystianPog/Introduction-Into-Big-Data-Analytics
 * ### Principles of Economics
 * ### English C1+
 
