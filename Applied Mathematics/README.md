@@ -4,6 +4,7 @@
 * ### Partial Differential Equations with Applications in Physics and Industry
 * ### Life Insurance Models
 * ### Data Mining
+    * https://github.com/KrystianPog/Data-Mining
 * ### Introduction Into Big Data Analytics
 * ### Principles of Economics
 * ### English C1+
