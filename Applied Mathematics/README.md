@@ -13,6 +13,7 @@
 ## Semester 2:
 * ### Optimization Theory
 * ### Agent-based Modelling of Complex Systems
+    * https://github.com/KrystianPog/Agent-based-Modelling-of-Complex-Systems
 * ### Analysis of Unstructured Data
 * ### Machine Learning
 * ### Mathematical Image Processing
