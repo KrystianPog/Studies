@@ -17,6 +17,7 @@
 * ### Analysis of Unstructured Data
     * https://github.com/KrystianPog/Analysis-of-Unstructured-Data
 * ### Machine Learning
+    * https://github.com/KrystianPog/Machine-Learning
 * ### Mathematical Image Processing
     * https://github.com/KrystianPog/Mathematical-Image-Processing
 * ### Ethics of New Technologies
