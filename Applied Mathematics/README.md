@@ -28,3 +28,4 @@
     * https://github.com/KrystianPog/Perturbation-Methods
 * ### Diploma Seminar
 * ### Dipoloma Thesis
+    * https://github.com/KrystianPog/Master-Thesis
