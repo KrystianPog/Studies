@@ -25,5 +25,6 @@
 
 ## Semester 7:
 * ### Perturbation Methods
+    * https://github.com/KrystianPog/Perturbation-Methods
 * ### Diploma Seminar
 * ### Dipoloma Thesis
